@@ -3,11 +3,6 @@ permalink: /Assignment-2/
 title: "Assignment-2"
 ---
 
----
-permalink: /Assignment-2/
-title: "Assignment-2"
----
-
 
 # **Luxury Trade in Zanzibar 1915 \- 1919**
 
